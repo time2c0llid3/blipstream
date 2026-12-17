@@ -2,6 +2,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/serverprog.dir/link.d"
   "CMakeFiles/serverprog.dir/src/main.cpp.o"
   "CMakeFiles/serverprog.dir/src/main.cpp.o.d"
+  "CMakeFiles/serverprog.dir/src/wire.cpp.o"
+  "CMakeFiles/serverprog.dir/src/wire.cpp.o.d"
   "serverprog"
   "serverprog.pdb"
 )

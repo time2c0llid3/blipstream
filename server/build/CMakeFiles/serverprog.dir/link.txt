@@ -1,1 +1,1 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/serverprog.dir/link.d CMakeFiles/serverprog.dir/src/main.cpp.o -o serverprog
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/serverprog.dir/link.d CMakeFiles/serverprog.dir/src/main.cpp.o CMakeFiles/serverprog.dir/src/wire.cpp.o -o serverprog

@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/josh/projects/blipstream/server/src/main.cpp" "CMakeFiles/serverprog.dir/src/main.cpp.o" "gcc" "CMakeFiles/serverprog.dir/src/main.cpp.o.d"
+  "/home/josh/projects/blipstream/server/src/wire.cpp" "CMakeFiles/serverprog.dir/src/wire.cpp.o" "gcc" "CMakeFiles/serverprog.dir/src/wire.cpp.o.d"
   "" "serverprog" "gcc" "CMakeFiles/serverprog.dir/link.d"
   )
 
